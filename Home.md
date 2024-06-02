@@ -1,1 +1,4 @@
-Welcome to the taller02-grupo05 wiki!
+Bienvenido a la wiki desarrollada por:
+Ronin Carrión.
+José Luis Benítez.
+
